@@ -1,0 +1,8 @@
+{
+  "name": "Elevate Fitness & Wellness Club",
+  "description": "A premium fitness and wellness concierge experience featuring an advanced AI voice and chat agent with Google Maps integration for personalized travel and location guidance.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
